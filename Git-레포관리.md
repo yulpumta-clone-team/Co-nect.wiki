@@ -1,8 +1,10 @@
 Table of Content
 
-
-
+- [처음에 시도했던 브랜치 전략](https://github.com/yulpumta-clone-team/Co-nect/wiki/Git-%EB%A0%88%ED%8F%AC%EA%B4%80%EB%A6%AC#1-%EC%B2%98%EC%9D%8C%EC%97%90-%EC%8B%9C%EB%8F%84%ED%96%88%EB%8D%98-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
+- [두 번째로 시도한 브랜치 전략](https://github.com/yulpumta-clone-team/Co-nect/wiki/Git-%EB%A0%88%ED%8F%AC%EA%B4%80%EB%A6%AC#2-%EB%91%90-%EB%B2%88%EC%9E%AC%EB%A1%9C-%EC%8B%9C%EB%8F%84%ED%95%9C-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
+- [새롭게 정한 브랜치 전략(최종)](https://github.com/yulpumta-clone-team/Co-nect/wiki/Git-%EB%A0%88%ED%8F%AC%EA%B4%80%EB%A6%AC#3-%EC%83%88%EB%A1%9C-%EC%A0%95%ED%95%9C-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5-%EB%B0%8F-%EB%A0%88%ED%8F%AC%EC%A7%80%EB%A1%9C%EB%A6%AC-%EA%B4%80%EB%A6%AC)
 <hr />
+
 # Branch 관리
 
 ## 1. 처음에 시도했던 브랜치 전략
