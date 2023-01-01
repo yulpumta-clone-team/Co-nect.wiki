@@ -16,8 +16,8 @@
 
 ## :page_with_curl: 설계
 
-- [사용자 흐름 설계(스토리정리)](https://dear-phosphorus-929.notion.site/ec7398ccba1449e3a4f3e130c38724c7)
-- [API 설계](https://dear-phosphorus-929.notion.site/ed5028c89bfa4342a9bc3fc112b8beb2?v=1f9bb30b8f4348b8a851b8f829644e20)
+- [사용자 흐름 설계(스토리정리) - 노션](https://dear-phosphorus-929.notion.site/ec7398ccba1449e3a4f3e130c38724c7)
+- [API 설계 - 노션](https://dear-phosphorus-929.notion.site/ed5028c89bfa4342a9bc3fc112b8beb2?v=1f9bb30b8f4348b8a851b8f829644e20)
 
 ## 🤔 협업을 위한 노력
 
