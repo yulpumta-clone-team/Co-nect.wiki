@@ -14,7 +14,7 @@
 <summary>🤼 협업전략 </summary>
 
 - [코드 컨벤션](https://github.com/kimyouknow/codesquad-airbnb/wiki/코드-컨벤션)
-- [깃허브 컨벤션](https://github.com/kimyouknow/codesquad-airbnb/wiki/깃허브-컨벤션)
+- [깃허브 컨벤션](https://github.com/yulpumta-clone-team/Co-nect/wiki/Github-&-Git-컨벤션)
 - [깃허브 전략](https://github.com/kimyouknow/codesquad-airbnb/wiki/깃허브-전략)
 - [PR리뷰 및 컨벤션](https://github.com/kimyouknow/codesquad-airbnb/wiki/PR리뷰-및-컨벤션)
 - [PR 및 브랜치 최신화 전략](https://github.com/kimyouknow/codesquad-airbnb/wiki/PR-및-브랜치-최신화-룰)
