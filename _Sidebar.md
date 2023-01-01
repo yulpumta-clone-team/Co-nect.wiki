@@ -3,6 +3,14 @@
 🤝 [예시]()
 
 <details>
+<summary>👀 주요기능소개 </summary>
+
+- [프로젝트 주요기능](https://github.com/yulpumta-clone-team/Co-nect/wiki/프로젝트-주요-기능-(자세한-버전))
+
+</details>
+
+
+<details>
 <summary>🤼 협업전략 </summary>
 
 - [코드 컨벤션](https://github.com/kimyouknow/codesquad-airbnb/wiki/코드-컨벤션)
