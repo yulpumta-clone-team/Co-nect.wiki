@@ -1,4 +1,4 @@
-🏠 [Home](https://github.com/kimyouknow/codesquad-airbnb/wiki)
+🏠 [Home](https://github.com/yulpumta-clone-team/Co-nect/wiki)
 
 ## 👀 주요기능소개
 
