@@ -130,4 +130,4 @@ feature작업이 끝나면 pr을 통해 develop에 반영한다.
 
 [https://gyoogle.dev/blog/github/Git vs GitHub vs GitLab Flow.html](https://gyoogle.dev/blog/github/Git%20vs%20GitHub%20vs%20GitLab%20Flow.html)
 
-[[https://medium.com/daangn/deploy-브랜치-전략-활용-방법-545f278ca878](https://medium.com/daangn/deploy-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5-%ED%99%9C%EC%9A%A9-%EB%B0%A9%EB%B2%95-545f278ca878)](https://medium.com/daangn/deploy-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5-%ED%99%9C%EC%9A%A9-%EB%B0%A9%EB%B2%95-545f278ca878)
+[https://medium.com/daangn/deploy-브랜치-전략-활용-방법-545f278ca878](https://medium.com/daangn/deploy-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5-%ED%99%9C%EC%9A%A9-%EB%B0%A9%EB%B2%95-545f278ca878)
