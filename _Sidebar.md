@@ -3,8 +3,8 @@
 ## 👀 주요기능소개
 
 - [프로젝트 주요기능](https://github.com/yulpumta-clone-team/Co-nect/wiki/프로젝트-주요-기능-(자세한-버전))
-- [FE에서 사용한 프레임워크 및 라이브러리]()
-- [BE에서 사용한 프레임워크 및 라이브러리]()
+- [FE에서 사용한 프레임워크 및 라이브러리](https://github.com/yulpumta-clone-team/Co-nect/wiki/[FE]-사용한-프레임-워크-및-라이브러리-설명)
+- [BE에서 사용한 프레임워크 및 라이브러리](https://github.com/yulpumta-clone-team/Co-nect/wiki/%5BBE%5D-사용한-프레임-워크-및-라이브러리-설명)
 
 ## 🤼 협업전략 
 
