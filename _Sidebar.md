@@ -12,6 +12,7 @@
 - [깃허브 컨벤션](https://github.com/yulpumta-clone-team/Co-nect/wiki/Github-&-Git-컨벤션)
 - [깃허브 레포 관리](https://github.com/yulpumta-clone-team/Co-nect/wiki/Git-레포관리)
 - [폴더 및 파일 구조](https://github.com/yulpumta-clone-team/Co-nect/wiki/폴더-및-파일-구조)
+- [노션 활용(회의록 및 백로그 관리)](https://github.com/yulpumta-clone-team/Co-nect/wiki/노션활용)
 
 ## :page_with_curl: 설계
 
