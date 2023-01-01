@@ -31,7 +31,7 @@
 <details>
 <summary> 🤔 협업을 위한 노력 </summary>
 
-
+- [Issue 단위 브랜치 전략](https://github.com/yulpumta-clone-team/Co-nect/wiki/Issue단위-브랜치-전략)
 
 </details>
 
