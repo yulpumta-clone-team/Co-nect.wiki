@@ -1,3 +1,18 @@
+Table of content
+
+[1. Mocking API를 사용한 이유](https://github.com/yulpumta-clone-team/Co-nect/wiki/MSW%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-API-Mocking#1-mocking-api%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%9C-%EC%9D%B4%EC%9C%A0) 
+
+[2. 여러 가지 대안 중 MSW를 선택한 이유](https://github.com/yulpumta-clone-team/Co-nect/wiki/MSW%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-API-Mocking#2-%EC%97%AC%EB%9F%AC-%EA%B0%80%EC%A7%80-%EB%8C%80%EC%95%88-%EC%A4%91-msw%EB%A5%BC-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
+
+[3. MSW가 동작하는 방식](https://github.com/yulpumta-clone-team/Co-nect/wiki/MSW%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-API-Mocking#3-msw%EA%B0%80-%EB%8F%99%EC%9E%91%ED%95%98%EB%8A%94-%EB%B0%A9%EC%8B%9D)
+
+[4. 간단한 사용 방법 설명](https://github.com/yulpumta-clone-team/Co-nect/wiki/MSW%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-API-Mocking#4-%EA%B0%84%EB%8B%A8%ED%95%9C-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95-%EC%84%A4%EB%AA%85)
+
+[5. 우리 프로젝트에 적용한 방법 (CRA 기준)](https://github.com/yulpumta-clone-team/Co-nect/wiki/MSW%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-API-Mocking#5-%EC%9A%B0%EB%A6%AC-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90-%EC%A0%81%EC%9A%A9%ED%95%9C-%EB%B0%A9%EB%B2%95-cra-%EA%B8%B0%EC%A4%80)
+
+[6. 사용 후기 및 개선점](https://github.com/yulpumta-clone-team/Co-nect/wiki/MSW%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-API-Mocking#6-%EC%82%AC%EC%9A%A9-%ED%9B%84%EA%B8%B0-%EB%B0%8F-%EA%B0%9C%EC%84%A0%EC%A0%90)
+
+<hr />
 MSW 및 mocking에 대한 아이디어의 대부분을 [kakao-tech: Mocking으로 생산성까지 챙기는 FE 개발](https://tech.kakao.com/2021/09/29/mocking-fe/) 해당 글을 통해 알게되었습니다. 참고한 글만큼 전문적이지는 못하지만 저희가 고민한 mocking에 대한 내용과 어떤 생각을 가지고 msw를 도입하고 어떤 방법으로 활용했는지 공유하고자 합니다!
 
 # 1. Mocking API를 사용한 이유
