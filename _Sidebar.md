@@ -28,6 +28,8 @@
 
 ## 🤔 더 나은 서비스를 위한 노력
 
+- [로그인 유지](https://github.com/yulpumta-clone-team/Co-nect/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%9C%A0%EC%A7%80)
+
 ## 🤔 더 나은 개발을 위한 노력
 
 - [FE : MSW를 활용한 API Mocking](https://github.com/yulpumta-clone-team/Co-nect/wiki/MSW를-활용한-API-Mocking)
