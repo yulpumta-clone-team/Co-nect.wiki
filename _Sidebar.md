@@ -34,3 +34,4 @@
 - [FE : useRoutes로 라우팅 관리하기](https://github.com/yulpumta-clone-team/Co-nect/wiki/useRoutes로-라우팅-관리하기)
 - [FE : UI/UX 용어 정리](https://github.com/yulpumta-clone-team/Co-nect/wiki/UI-UX-용어정리)
 - [FE : Storybook 활용(feat. Chormatic을 활용한 협업)](https://github.com/yulpumta-clone-team/Co-nect/wiki/Storybook-활용-(feat.-Chormatic을-활용한-협업))
+- [FE : 상태관리 migration (redux-→ react context api)](https://github.com/yulpumta-clone-team/Co-nect/wiki/상태관리-migration-(redux-→-react-context-api))
