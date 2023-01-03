@@ -36,3 +36,4 @@
 - [FE : Storybook 활용(feat. Chormatic을 활용한 협업)](https://github.com/yulpumta-clone-team/Co-nect/wiki/Storybook-활용-(feat.-Chormatic을-활용한-협업))
 - [FE : 상태관리 migration (redux-→ react context api)](https://github.com/yulpumta-clone-team/Co-nect/wiki/상태관리-migration-(redux-→-react-context-api))
 - [FE : CORS란?(우리가 겪은 문제들)](https://github.com/yulpumta-clone-team/Co-nect/wiki/CORS란%3F(우리가-겪은-문제들))
+- [FE : 도메인별 Api 파일 구분 및 공통 에러 핸들러 생성](https://github.com/yulpumta-clone-team/Co-nect/wiki/도메인별-Api-파일-구분-및-공통-에러-핸들러-생성)
