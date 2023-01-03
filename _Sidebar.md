@@ -33,3 +33,4 @@
 - [FE : MSW를 활용한 API Mocking](https://github.com/yulpumta-clone-team/Co-nect/wiki/MSW를-활용한-API-Mocking)
 - [FE : useRoutes로 라우팅 관리하기](https://github.com/yulpumta-clone-team/Co-nect/wiki/useRoutes로-라우팅-관리하기)
 - [FE : UI/UX 용어 정리](https://github.com/yulpumta-clone-team/Co-nect/wiki/UI-UX-용어정리)
+- [FE : Storybook 활용(feat. Chormatic을 활용한 협업)](https://github.com/yulpumta-clone-team/Co-nect/wiki/Storybook-활용-(feat.-Chormatic을-활용한-협업))
