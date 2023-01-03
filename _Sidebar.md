@@ -42,4 +42,4 @@
 - [FE : 도메인별 Api 파일 구분 및 공통 에러 핸들러 생성](https://github.com/yulpumta-clone-team/Co-nect/wiki/도메인별-Api-파일-구분-및-공통-에러-핸들러-생성)
 - [FE : Http method에 따른 api 상태 UI 구분](https://github.com/yulpumta-clone-team/Co-nect/wiki/Http-method에-따른-api-상태-UI-구분)
 - [BE : java stream API 를 이용해 코드 가독성 제고](https://github.com/yulpumta-clone-team/Co-nect/wiki/java-stream-API-를-이용해-코드-가독성-제고)
-- [BE : AOP를 활용해 특정 DTO에 정보 추가]((https://github.com/yulpumta-clone-team/Co-nect/wiki/AOP를-활용해-특정-DTO에-정보-추가)
+- [BE : AOP를 활용해 특정 DTO에 정보 추가](https://github.com/yulpumta-clone-team/Co-nect/wiki/AOP를-활용해-특정-DTO에-정보-추가)
