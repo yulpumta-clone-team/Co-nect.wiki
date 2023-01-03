@@ -25,6 +25,7 @@
 
 - [Issue 단위 브랜치 전략](https://github.com/yulpumta-clone-team/Co-nect/wiki/Issue단위-브랜치-전략)
 - [Upstream / Downstream & fork  이해](https://github.com/yulpumta-clone-team/Co-nect/wiki/Upstream---Downstream-&-fork)
+- [rebase와 merge 공부](https://github.com/yulpumta-clone-team/Co-nect/wiki/rebase와-merge-공부)
 
 ## 🤔 더 나은 서비스를 위한 노력
 
