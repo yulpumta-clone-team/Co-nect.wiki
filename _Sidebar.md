@@ -18,7 +18,7 @@
 
 - [사용자 흐름 설계(스토리정리) - 노션](https://dear-phosphorus-929.notion.site/ec7398ccba1449e3a4f3e130c38724c7)
 - [API 설계 - 노션](https://dear-phosphorus-929.notion.site/ed5028c89bfa4342a9bc3fc112b8beb2?v=1f9bb30b8f4348b8a851b8f829644e20)
-- [디자인 설계 피그마](https://www.figma.com/file/SQq28AVisHuYTS8YtxbiaX/conect?node-id=0%3A1&t=KVtUP09BNPSXRCfK-0)
+- [디자인 설계 - 피그마](https://www.figma.com/file/SQq28AVisHuYTS8YtxbiaX/conect?node-id=0%3A1&t=KVtUP09BNPSXRCfK-0)
 - [UI 개발 현황 - chromatic with storybook](https://www.chromatic.com/library?appId=62fa503128dbe94a1f02e5a7&branch=yulpumta-clone-team:develop)
 
 ## 🤔 협업을 위한 노력
