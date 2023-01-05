@@ -1,16 +1,20 @@
 Table of content
 
-[1. 스토리북을 사용한 컴포넌트 주도 개발](https://github.com/yulpumta-clone-team/Co-nect/wiki/Storybook-%ED%99%9C%EC%9A%A9-(feat.-Chormatic%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%98%91%EC%97%85)#1-%EC%8A%A4%ED%86%A0%EB%A6%AC%EB%B6%81%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%9C-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%A3%BC%EB%8F%84-%EA%B0%9C%EB%B0%9C) 
-- [1-1. 스토리 북을 사용하게 된 이유](https://github.com/yulpumta-clone-team/Co-nect/wiki/Storybook-%ED%99%9C%EC%9A%A9-(feat.-Chormatic%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%98%91%EC%97%85)#1-1-%EC%8A%A4%ED%86%A0%EB%A6%AC-%EB%B6%81%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B2%8C-%EB%90%9C-%EC%9D%B4%EC%9C%A0)
-- [1-2. FE 컴포넌트 단위 개발을 적용해보자!](https://github.com/yulpumta-clone-team/Co-nect/wiki/Storybook-%ED%99%9C%EC%9A%A9-(feat.-Chormatic%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%98%91%EC%97%85)#1-2-fe-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EB%8B%A8%EC%9C%84-%EA%B0%9C%EB%B0%9C%EC%9D%84-%EC%A0%81%EC%9A%A9%ED%95%B4%EB%B3%B4%EC%9E%90)
-- [1-3. 프로젝트에서 적용한 방식](https://github.com/yulpumta-clone-team/Co-nect/wiki/Storybook-%ED%99%9C%EC%9A%A9-(feat.-Chormatic%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%98%91%EC%97%85)#1-1-%EC%8A%A4%ED%86%A0%EB%A6%AC-%EB%B6%81%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B2%8C-%EB%90%9C-%EC%9D%B4%EC%9C%A0)
-- [1-4. 프로젝트에 적용하면서 겪은 문제점](https://github.com/yulpumta-clone-team/Co-nect/wiki/Storybook-%ED%99%9C%EC%9A%A9-(feat.-Chormatic%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%98%91%EC%97%85)#1-1-%EC%8A%A4%ED%86%A0%EB%A6%AC-%EB%B6%81%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B2%8C-%EB%90%9C-%EC%9D%B4%EC%9C%A0)
-- [1-5. 여전히 남은 문제점](https://github.com/yulpumta-clone-team/Co-nect/wiki/Storybook-%ED%99%9C%EC%9A%A9-(feat.-Chormatic%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%98%91%EC%97%85)#1-5-%EC%97%AC%EC%A0%84%ED%9E%88-%EB%82%A8%EC%9D%80-%EB%AC%B8%EC%A0%9C%EC%A0%90)
-
 [2. Chormatic](https://github.com/yulpumta-clone-team/Co-nect/wiki/Storybook-%ED%99%9C%EC%9A%A9-(feat.-Chormatic%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%98%91%EC%97%85)#1-5-%EC%97%AC%EC%A0%84%ED%9E%88-%EB%82%A8%EC%9D%80-%EB%AC%B8%EC%A0%9C%EC%A0%90)
 - [2-1. 자동 CI환경 만들기](https://github.com/yulpumta-clone-team/Co-nect/wiki/Storybook-%ED%99%9C%EC%9A%A9-(feat.-Chormatic%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%98%91%EC%97%85)#1-5-%EC%97%AC%EC%A0%84%ED%9E%88-%EB%82%A8%EC%9D%80-%EB%AC%B8%EC%A0%9C%EC%A0%90)
 
-[3. 고민 및 개선사항](https://github.com/yulpumta-clone-team/Co-nect/wiki/Storybook-%ED%99%9C%EC%9A%A9-(feat.-Chormatic%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%98%91%EC%97%85)#1-5-%EC%97%AC%EC%A0%84%ED%9E%88-%EB%82%A8%EC%9D%80-%EB%AC%B8%EC%A0%9C%EC%A0%90)
+[3. 고민 및 개선사항](https://github.com/yulpumta-clone-team/Co-nect/wiki/Storybook-활용-(feat.-Chormatic을-활용한-협업)#3-고민-및-개선사항)
+
+[1. 스토리북을 사용한 컴포넌트 주도 개발](https://github.com/yulpumta-clone-team/Co-nect/wiki/Storybook-%ED%99%9C%EC%9A%A9-(feat.-Chormatic%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%98%91%EC%97%85)#1-%EC%8A%A4%ED%86%A0%EB%A6%AC%EB%B6%81%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%9C-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%A3%BC%EB%8F%84-%EA%B0%9C%EB%B0%9C)
+
+- [1-1. 스토리 북을 사용하게 된 이유](https://github.com/yulpumta-clone-team/Co-nect/wiki/Storybook-%ED%99%9C%EC%9A%A9-(feat.-Chormatic%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%98%91%EC%97%85)#1-1-%EC%8A%A4%ED%86%A0%EB%A6%AC-%EB%B6%81%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B2%8C-%EB%90%9C-%EC%9D%B4%EC%9C%A0)
+- [1-2. FE 컴포넌트 단위 개발을 적용해보자!](https://github.com/yulpumta-clone-team/Co-nect/wiki/Storybook-%ED%99%9C%EC%9A%A9-(feat.-Chormatic%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%98%91%EC%97%85)#1-1-%EC%8A%A4%ED%86%A0%EB%A6%AC-%EB%B6%81%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B2%8C-%EB%90%9C-%EC%9D%B4%EC%9C%A0)
+- [1-3. 프로젝트에서 적용한 방식](https://github.com/yulpumta-clone-team/Co-nect/wiki/Storybook-%ED%99%9C%EC%9A%A9-(feat.-Chormatic%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%98%91%EC%97%85)#1-3-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90%EC%84%9C-%EC%A0%81%EC%9A%A9%ED%95%9C-%EB%B0%A9%EC%8B%9D)
+- [1-4. 프로젝트에 적용하면서 겪은 문제점](https://github.com/yulpumta-clone-team/Co-nect/wiki/Storybook-%ED%99%9C%EC%9A%A9-(feat.-Chormatic%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%98%91%EC%97%85)#1-4-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90-%EC%A0%81%EC%9A%A9%ED%95%98%EB%A9%B4%EC%84%9C-%EA%B2%AA%EC%9D%80-%EB%AC%B8%EC%A0%9C%EC%A0%90)
+- [1-5. 여전히 남은 문제점](https://github.com/yulpumta-clone-team/Co-nect/wiki/Storybook-%ED%99%9C%EC%9A%A9-(feat.-Chormatic%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%98%91%EC%97%85)#1-5-%EC%97%AC%EC%A0%84%ED%9E%88-%EB%82%A8%EC%9D%80-%EB%AC%B8%EC%A0%9C%EC%A0%90)
+
+[2. Chormatic](https://github.com/yulpumta-clone-team/Co-nect/wiki/Storybook-%ED%99%9C%EC%9A%A9-(feat.-Chormatic%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%98%91%EC%97%85)#2-chormatic)
+- [2-1. 자동 CI환경 만들기](https://github.com/yulpumta-clone-team/Co-nect/wiki/Storybook-%ED%99%9C%EC%9A%A9-(feat.-Chormatic%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%98%91%EC%97%85)#2-1-%EC%9E%90%EB%8F%99-ci%ED%99%98%EA%B2%BD-%EB%A7%8C%EB%93%A4%EA%B8%B0)
 
 <hr />
 
