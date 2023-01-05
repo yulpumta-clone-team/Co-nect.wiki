@@ -65,7 +65,7 @@ https://www.inkoop.io/blog/a-guide-to-js-docs-for-react-js/
 https://gist.github.com/DeruiDENG/074b15de1ebc23ee8d307c14198c1231
 
 ### 당시 pr
-https://www.notion.so/e934229c13a84ba68f888eb5925139bb#b00f669cbd8d43dcb6b47e862a3da1df
+https://github.com/yulpumta-clone-team/Co-nect/issues/177
 <br>
 <br>
 
