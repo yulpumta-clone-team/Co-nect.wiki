@@ -25,6 +25,12 @@ CORS는 다른 출처임에도 브라우저상에서 서로 상호작용이 가�
 <hr />
 Table of Content
 
+- [1. SOP (Same Origin Policy)](https://github.com/yulpumta-clone-team/Co-nect/wiki/CORS%EB%9E%80%3F(%EC%9A%B0%EB%A6%AC%EA%B0%80-%EA%B2%AA%EC%9D%80-%EB%AC%B8%EC%A0%9C%EB%93%A4)#1-sop-same-origin-policy)
+- [2. CORS (Cross-Origin Resource Sharing)](https://github.com/yulpumta-clone-team/Co-nect/wiki/CORS%EB%9E%80%3F(%EC%9A%B0%EB%A6%AC%EA%B0%80-%EA%B2%AA%EC%9D%80-%EB%AC%B8%EC%A0%9C%EB%93%A4)#2-cors-cross-origin-resource-sharing)
+- [3. CORS 이슈 발생 및 에러 해결 과정](https://github.com/yulpumta-clone-team/Co-nect/wiki/CORS%EB%9E%80%3F(%EC%9A%B0%EB%A6%AC%EA%B0%80-%EA%B2%AA%EC%9D%80-%EB%AC%B8%EC%A0%9C%EB%93%A4)#3-cors-%EC%9D%B4%EC%8A%88-%EB%B0%9C%EC%83%9D-%EB%B0%8F-%EC%97%90%EB%9F%AC-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95)
+- [4. 최종 설정: proxy 사용 ](https://github.com/yulpumta-clone-team/Co-nect/wiki/CORS%EB%9E%80%3F(%EC%9A%B0%EB%A6%AC%EA%B0%80-%EA%B2%AA%EC%9D%80-%EB%AC%B8%EC%A0%9C%EB%93%A4)#4-%EC%B5%9C%EC%A2%85-%EC%84%A4%EC%A0%95-proxy-%EC%82%AC%EC%9A%A9)
+- [5. proxy서버가 정확히 뭘까? 안전할까?](https://github.com/yulpumta-clone-team/Co-nect/wiki/CORS%EB%9E%80%3F(%EC%9A%B0%EB%A6%AC%EA%B0%80-%EA%B2%AA%EC%9D%80-%EB%AC%B8%EC%A0%9C%EB%93%A4)#5-proxy%EC%84%9C%EB%B2%84%EA%B0%80-%EC%A0%95%ED%99%95%ED%9E%88-%EB%AD%98%EA%B9%8C-%EC%95%88%EC%A0%84%ED%95%A0%EA%B9%8C)
+
 <hr />
 
 # 1. SOP (Same Origin Policy)
