@@ -19,14 +19,14 @@ Table of Contents
 
 ### **코넥트에서의 api요청 코드 작성⇒**
 
-[도메인별 Api 파일 구분 및 공통 에러 핸들러 생성](https://www.notion.so/Api-5b7cc1e73b584a9c9a8824b25e93c8c0)
+[도메인별 Api 파일 구분 및 공통 에러 핸들러 생성](https://github.com/yulpumta-clone-team/Co-nect/wiki/도메인별-Api-파일-구분-및-공통-에러-핸들러-생성)
 <br>
 <br>
 ## `http-proxy-middleware`
 ### 해당 라이브러리는 CORS 오류 해결을 위해 사용하였다.
 
 ### 프로젝트를 진행하며 겪은 CORS 오류⇒
-[CORS란? (우리가 겪은 문제들)](https://www.notion.so/CORS-a46801b8c2b34b589e333b75473bc8d6) 
+[CORS란? (우리가 겪은 문제들)](https://github.com/yulpumta-clone-team/Co-nect/wiki/CORS란%3F(우리가-겪은-문제들)) 
 
 **../webapp/프론트 프로젝트명/package.json 에 proxy설정**
 
@@ -189,7 +189,7 @@ export default SomeComponent (){
 ## `MSW`
 ### **mocking api 여러가지 tool 중 msw 선택**
 
-[MSW를 활용한 API Mocking](https://www.notion.so/MSW-API-Mocking-3173346d5cf94be8ab999fc3a9c0d1b0)
+[MSW를 활용한 API Mocking](https://github.com/yulpumta-clone-team/Co-nect/wiki/MSW를-활용한-API-Mocking)
 <br>
 <br>
 
@@ -202,4 +202,4 @@ export default SomeComponent (){
 
 [Library * kimyouknow/Co-nect](https://www.chromatic.com/library?appId=62fa503128dbe94a1f02e5a7&branch=yulpumta-clone-team:develop)
 
-[Storybook 활용 (feat. Chormatic을 활용한 협업)](https://www.notion.so/Storybook-feat-Chormatic-26d7edfd097b4a519395148decafce30)
+[Storybook 활용 (feat. Chormatic을 활용한 협업)](https://github.com/yulpumta-clone-team/Co-nect/wiki/Storybook-활용-(feat.-Chormatic을-활용한-협업))
