@@ -19,7 +19,7 @@ CORS는 다른 출처임에도 브라우저상에서 서로 상호작용이 가�
 // localhost:8080(클라이언트 측) --X (CORS)--> domain.com (서버 측)
 
 // 프록시를 설정 후
-// localhost:8080(클라이언트 측) --O 프록시가 설정된 local server --> domain.com (서버 측)
+// localhost:8080(클라이언트 측) < -- O -- > 프록시가 설정된 local server < --- > domain.com (서버 측)
 ```
 
 <hr />
