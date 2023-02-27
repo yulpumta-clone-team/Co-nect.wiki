@@ -59,13 +59,13 @@ GET 요청외의 다른 method의 특징은 서버나 데이터베이스의 로�
 
  저희 프로젝트에서는 api 요청에 관한 로직을 useAxios라는 custom hooks로 관리했습니다. useAxios는 axios 인스턴스와 즉시 실행 여부(immediate)에 따라 두 개의 핵심 메서드가 동작하는 hooks입니다. 
 
-- `getExecution`: immediate가 true일 때, 컴포넌트가 마운트되는 시점에서 axios 인스턴스를 실행하는 함수입니다.
-- `notGetExecution`: immediate가 false일 때, 특정 동작이 실행되는 시점에서  axios 인스턴스를 실행하는 함수입니다.
+- `requestQuery`: immediate가 true일 때, 컴포넌트가 마운트되는 시점에서 axios 인스턴스를 실행하는 함수입니다.
+- `requestCommand`: immediate가 false일 때, 특정 동작이 실행되는 시점에서  axios 인스턴스를 실행하는 함수입니다.
 
-getExecution과 notGetExecution 로직은 동일하지만 `로딩 상태를 알리는 방식 다릅니다.` 
+requestQuery과 requestCommand 로직은 동일하지만 `로딩 상태를 알리는 방식 다릅니다.` 
 
-- `getExecution`: API 상태에 따라 isLoading, responseData, error라는 useAxios의 내부 state를 변경합니다. (state는 useAxios가 호출된 컴포넌트에서 사용됩니다.)
-- `notGetExecution`: 토스트 알람으로 API 상태를 표시합니다. (useAxios의 내부 state를 변경하지 않습니다.)
+- `requestQuery`: API 상태에 따라 isLoading, responseData, error라는 useAxios의 내부 state를 변경합니다. (state는 useAxios가 호출된 컴포넌트에서 사용됩니다.)
+- `requestCommand `: 토스트 알람으로 API 상태를 표시합니다. (useAxios의 내부 state를 변경하지 않습니다.)
 
 위의 설명만 봐서는 구체적인 로직을 파악하기 어려울 것 같아 예시를 준비했습니다. 
 
@@ -110,7 +110,7 @@ export default function EditTeamPostDetail({targetTeam}) {
   // 생략
 
   // 수정 요청 api hooks
-  const { notGetExecution } = useAxios({
+  const { requestCommand } = useAxios({
     axiosInstance: teamApi.EDIT_TEAM_POST,
     immediate: false,
     axiosConfig: { id: teamId },
@@ -156,10 +156,11 @@ const useAxios = ({ axiosInstance, axiosConfig, immediate = true }) => {
   // 생략
 
   /**
-   * 새로운 axios config와 함께 api호출을 실행하는 함수
+   * Query(조회) : HTTP GET 요청
+   * @function
    * @param {Object} newConfig axios instance에 넘겨줄 새로운 axios config
    */
-  const getExecution = async (newConfig) => {
+  const requestQuery = async (newConfig) => {
     dispatch({ type: LOADING_TYPE });
     try {
       const ctrl = new AbortController();
@@ -172,7 +173,7 @@ const useAxios = ({ axiosInstance, axiosConfig, immediate = true }) => {
       dispatch({ type: SUCCESS_TYPE, responseData });
     } catch (error) {
       console.error(error);
-      handleExiredToken(error.httpStatus);
+      handleExpiredToken(error.httpStatus);
       dispatch({
         type: ERROR_TYPE,
         error: {
@@ -183,7 +184,15 @@ const useAxios = ({ axiosInstance, axiosConfig, immediate = true }) => {
     }
   };
 
-  const notGetExecution = async ({ newConfig, successMessage = '요청 성공!', seconds = 1500 }) => {
+  /**
+   * Command(명렁) : HTTP POST, DELETE, PATCH ,etc... 요청
+   * @function
+   * @param {Object} commandParams command 요청에 필요한 매개변수
+   * @param {Object} commandParams.newConfig axios instance에 넘겨줄 새로운 axios config
+   * @param {string} commandParams.successMessage 토스트 알림으로 보여줄 성공 메시지(='요청 성공!')
+   * @param {number} commandParams.seconds 토스트 알림을 몇초뒤에 표시할지(=1500)
+   */
+  const requestCommand = async ({ newConfig, successMessage = '요청 성공!', seconds = 1500 }) => {
     let isOverStandard = true;
     setTimeout(() => {
       if (isOverStandard) notifyNewMessage(notifyDispatch, API_MESSAGE.LOADING, TOAST_TYPE.Info);
@@ -200,7 +209,7 @@ const useAxios = ({ axiosInstance, axiosConfig, immediate = true }) => {
       notifyNewMessage(notifyDispatch, successMessage, TOAST_TYPE.Success);
       return response;
     } catch (error) {
-      handleExiredToken(error.httpStatus);
+      handleExpiredToken(error.httpStatus);
       notifyNewMessage(notifyDispatch, error.message, TOAST_TYPE.Error);
     } finally {
       isOverStandard = false;
@@ -323,7 +332,15 @@ notGetExecution의 경우 “처리중”이라는 메시지를 보여줄 타이
 - setTimeout에서 설정한 시간이 지났는데 api요청이 오지 않았다면 isOverStandard는 여전히 true
 
 ```jsx
-const notGetExecution = async ({ newConfig, successMessage = '요청 성공!', seconds = 1500 }) => {
+  /**
+   * Command(명렁) : HTTP POST, DELETE, PATCH ,etc... 요청
+   * @function
+   * @param {Object} commandParams command 요청에 필요한 매개변수
+   * @param {Object} commandParams.newConfig axios instance에 넘겨줄 새로운 axios config
+   * @param {string} commandParams.successMessage 토스트 알림으로 보여줄 성공 메시지(='요청 성공!')
+   * @param {number} commandParams.seconds 토스트 알림을 몇초뒤에 표시할지(=1500)
+   */
+const requestCommand = async ({ newConfig, successMessage = '요청 성공!', seconds = 1500 }) => {
     let isOverStandard = true;
     setTimeout(() => {
       if (isOverStandard) notifyNewMessage(notifyDispatch, API_MESSAGE.LOADING, TOAST_TYPE.Info);
