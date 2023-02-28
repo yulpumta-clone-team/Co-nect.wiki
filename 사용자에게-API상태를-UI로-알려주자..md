@@ -224,7 +224,7 @@ const useAxios = ({ axiosInstance, axiosConfig, immediate = true }) => {
     return () => controller && controller.abort();
   }, [trigger]);
 
-  return { state, getExecution, notGetExecution, forceRefetch, resetState };
+  return { state, requestQuery, requestCommand, forceRefetch, resetState };
 };
 
 export default useAxios;
@@ -232,7 +232,7 @@ export default useAxios;
 
 ## 2-2. High order component (선언적 프로그래밍)
 
-notGetExecution는 함수내부에서 토스트 알람으로 UI에 API상태를 보여주지만 getExecution의 경우 외부에서 API상태에 따라 로딩 UI 및 에러 UI를 처리해야합니다. 
+requestCommand는 함수내부에서 토스트 알람으로 UI에 API상태를 보여주지만 requestQuery의 경우 외부에서 API상태에 따라 로딩 UI 및 에러 UI를 처리해야합니다. 
 
 GET API 요청이 있는 컴포넌트마다 아래와 같은 삼항연산자 및 if문 처리를 한다면 loading, error, responseData, useEffect등 컴포넌트 로직이 길어졌습니다. `하나의 컴포넌트에 성공, 실패, 로딩이라는 3가지 상태가 섞여 있어 코드를 파악하기 어렵다는 단점이 있었습니다.` 
 
@@ -318,11 +318,11 @@ export default function EditUserProfile() {
 
 ## 3-1. 적절한 추상화
 
-선언적인 프로그래밍과 적절한 추상화 모두 다른사람이 알아보기 쉬워야한다고 생각합니다. useAxios에서 getExecution와 notGetExecution은 하나의 execution함수로 통일한 뒤, 호출하는 API의 메서드에 따라 구분하는 건 어떨까하는 아쉬움이 남습니다. 
+선언적인 프로그래밍과 적절한 추상화 모두 다른사람이 알아보기 쉬워야한다고 생각합니다. useAxios에서 requestQuery와 requestCommand은 하나의 execution함수로 통일한 뒤, 호출하는 API의 메서드에 따라 구분하는 건 어떨까하는 아쉬움이 남습니다. 
 
 ## 3-2. 로딩 처리
 
-notGetExecution의 경우 “처리중”이라는 메시지를 보여줄 타이밍을 제어하기 어려웠습니다. notGetExecution 함수가 호출되자마자 “처리중”메시지를 보여준다면 곧바로 오는 API요청과 거의 동시에 보여 어색했습니다. 
+requestCommand의 경우 “처리중”이라는 메시지를 보여줄 타이밍을 제어하기 어려웠습니다. requestCommand 함수가 호출되자마자 “처리중”메시지를 보여준다면 곧바로 오는 API요청과 거의 동시에 보여 어색했습니다. 
 
 이를 해결하기 위해 flag변수와 setTimeout을 활용했습니다. 
 
